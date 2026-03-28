@@ -1,0 +1,4 @@
+Model Trained. Vocab: 14999
+Seed History: ['میرافلوریس', 'نام']
+Predicted Next Word (Trigram): اس
+Predicted Next Word (Fallback): کو
